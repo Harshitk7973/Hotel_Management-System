@@ -1,0 +1,10 @@
+# Disable script execution
+<FilesMatch "\.(php|php5|php7|phtml|pl|py|jsp|asp|sh|cgi)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Prevent engine override
+RemoveHandler .php .phtml .php5 .php7
+RemoveType .php .phtml .php5 .php7
+php_flag engine off

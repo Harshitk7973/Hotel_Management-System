@@ -1,0 +1,185 @@
+/* ==========================================================================
+   THE GRAND ANTIGRAVITY RESORT - Responsive / Media Queries
+   ========================================================================== */
+
+/* --- Medium Devices (Tablets, less than 992px) --- */
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .info-section-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .destination-card {
+        height: 350px;
+    }
+    
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    
+    .booking-form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .booking-form-grid .btn {
+        grid-column: span 2;
+    }
+    
+    .rooms-page-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .rooms-page-layout aside {
+        position: relative !important;
+        top: 0 !important;
+        width: 100%;
+    }
+}
+
+/* --- Small Devices (Mobile Portrait/Landscape, less than 768px) --- */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        top: 73px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 73px);
+        background-color: var(--bg-secondary);
+        border-top: 1px solid var(--border-light);
+        padding: 40px 20px;
+        transition: var(--transition-smooth);
+        overflow-y: auto;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 20px;
+    }
+    
+    .nav-buttons {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 20px;
+    }
+    
+    .nav-buttons .btn {
+        width: 100%;
+    }
+    
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        background-color: var(--bg-tertiary);
+        border: none;
+        width: 100%;
+        margin-top: 10px;
+        box-shadow: none;
+        display: none;
+    }
+    
+    .dropdown.active .dropdown-menu {
+        display: block;
+    }
+    
+    .hero-banner {
+        height: auto;
+        padding: 100px 0 150px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+    }
+    
+    .rooms-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-2, .grid-3 {
+        grid-template-columns: 1fr;
+    }
+    
+    .destinations-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .destination-card {
+        height: 320px;
+    }
+    
+    .footer-bottom-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .rooms-list .room-card {
+        flex-direction: column !important;
+        align-items: stretch;
+    }
+    
+    .rooms-list .room-image-wrapper {
+        width: 100% !important;
+        height: 220px !important;
+        min-height: auto !important;
+    }
+}
+
+/* --- Extra Small Devices (Tiny mobiles, less than 480px) --- */
+@media (max-width: 480px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-form-grid .btn {
+        grid-column: span 1;
+    }
+    
+    .section-header h2 {
+        font-size: 2rem;
+    }
+    
+    .auth-container {
+        padding: 30px 20px;
+    }
+}
